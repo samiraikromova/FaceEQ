@@ -1,0 +1,6 @@
+mediapipe==0.10.9
+opencv-python==4.8.1.78
+numpy<2
+pygame
+sounddevice
+soundfile
